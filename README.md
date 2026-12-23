@@ -1,43 +1,82 @@
-
 # Hey, I'm Ankush Pal 👋
 
 ### B.Tech Information Technology Student | NIT Srinagar
 
-I'm an undergraduate IT student passionate about frontend development and software engineering. I enjoy learning new technologies, building projects, and solving programming problems.
+I'm an undergraduate IT student interested in frontend development, software engineering and building practical applications. I enjoy exploring new technologies, working on projects and improving my problem-solving skills.
 
-- 🎓 B.Tech IT at NIT Srinagar (2025–2029)
-- 💻 Interested in React and frontend development
-- 🌱 Currently improving my JavaScript, React and DSA skills
+- 🎓 Pursuing B.Tech in Information Technology at **NIT Srinagar (2025–2029)**
+- 💻 Interested in React, JavaScript and frontend development
+- 🌱 Currently strengthening my programming, DSA and development skills
+- 🚀 Building projects and exploring new technologies
 - 🎯 Looking for internship opportunities and real-world development experience
 
-### 🛠️ Tech Stack
+---
 
-**Languages:**  
-C · C++ · Java · Python · JavaScript
+## 🛠️ Tech Stack
 
-**Frontend:**  
-HTML · CSS · React
+**Programming Languages**
 
-**Tools:**  
-GitHub · MS Office
+C · C++ · Java · Python · JavaScript · TypeScript
 
-### 🚀 Projects
+**Frontend Development**
 
-**Amazon Clone**
-- An e-commerce-inspired frontend built using HTML, CSS and JavaScript.
-- Practised webpage structure, styling and interactive functionality.
+HTML5 · CSS3 · React
 
-**React Practice Projects**
-- 11 hands-on programs covering components, props, state, hooks, lifecycle and custom hooks.
+**Tools & Platforms**
 
-### 🏆 Activities & Achievements
+Git · GitHub · Microsoft Office
 
-- Team Leader – Smart India Hackathon 2026 (college-level selection)
-- Outreach Member – NetworkX 2026, NIT Srinagar
+---
+
+## 🚀 Projects
+
+### 1. React Lab Programs
+
+A collection of 12 hands-on React programs created to practise and understand core React concepts.
+
+- Covers functional and class components, props, state, event handling and hooks.
+- Includes counter applications, custom hooks and component-based development.
+- **Tech Stack:** React, JavaScript, HTML, CSS
+- 🌐 [Live Demo](https://0909ankush022.github.io/firstProject/)
+- 💻 [GitHub Repository](https://github.com/0909Ankush022/firstProject)
+
+### 2. Gyaan-N-Chakra
+
+A college-level Smart India Hackathon project selected through the internal college selection process.
+
+- Worked as part of a team selected at the college level for SIH 2026.
+- **Tech Stack:** TypeScript
+- 💻 [GitHub Repository](https://github.com/0909Ankush022/gyaan-n-chakra)
+
+### 3. Amazon Clone
+
+An Amazon-inspired e-commerce frontend developed to practise frontend development.
+
+- Created a structured e-commerce webpage layout.
+- Practised HTML structure, CSS styling and frontend implementation.
+- **Tech Stack:** HTML, CSS
+- 💻 [GitHub Repository](https://github.com/0909Ankush022/amazon-clone)
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced React and modern frontend development
+- Data Structures and Algorithms
+- JavaScript and TypeScript
+- Building responsive and practical web applications
+
+---
+
+## 🏆 Activities & Achievements
+
+- **Team Leader**, Smart India Hackathon 2026 – College-level selection
+- **Outreach Member**, NetworkX 2026 – NIT Srinagar
 - State-level Basketball Player
 - Zonal-level Football Player
 
-### 🤝 Connect With Me
+---
 
-- LinkedIn: [Ankush Pal](https://www.linkedin.com/in/ankush-pal-13b386328/)
-- GitHub: [0909Ankush022](https://github.com/0909Ankush022)
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Ankush Pal](https://www.linkedin.com/in/ankush-pal-1-3b
