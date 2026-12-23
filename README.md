@@ -81,6 +81,6 @@ An Amazon-inspired e-commerce frontend developed to practise frontend developmen
 
 - **LinkedIn:** [Ankush Pal](https://www.linkedin.com/in/ankush-pal-1-3b
 
-GitHub: 0909Ankush022
+- **GitHub:** 0909Ankush022
 
-Email: ankush_2025bite022@nitsri.ac.in
+- **Email:** ankush_2025bite022@nitsri.ac.in
